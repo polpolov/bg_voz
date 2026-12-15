@@ -1,13 +1,16 @@
 {
   "schema_version": 2,
   "active": true,
-  "schedule_version": "2026-Year+2026-Summer",
-  "updated_at": "2026-07-02",
+  "hidden_station_ids": [
+  "novi_beograd"
+  ],
+  "schedule_version": "2027-Year",
+  "updated_at": "2026-12-15",
   "force_reload": false,
   "min_app_version": "1.5.0",
   "bundle": {
-    "id": "serbia_rail_2026",
-    "url": "https://raw.githubusercontent.com/polpolov/bg_voz/main/bundles/serbia_rail_2026.json"
+    "id": "serbia_rail_2027",
+    "url": "https://raw.githubusercontent.com/polpolov/bg_voz/main/bundles/serbia_rail_2027.json"
   },
   "ticketing": {
     "srbija_voz": {

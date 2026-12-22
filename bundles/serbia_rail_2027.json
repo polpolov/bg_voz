@@ -2,7 +2,7 @@
   "schema_version": 2,
   "version": 2,
   "bundle_id": "serbia_rail_2027",
-  "generated_at": "2026-12-15T12:45:07.415215Z",
+  "generated_at": "2026-12-22T10:41:12.407764Z",
   "schedule_version": "2027-Year",
   "sources": [
     {
@@ -4316,6 +4316,14 @@
       "direction_id": "beograd_subotica",
       "stops": [
         {
+          "station_id": "beograd_centar",
+          "time": "13:55"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "14:03"
+        },
+        {
           "station_id": "zemun",
           "time": "14:16"
         },
@@ -4343,6 +4351,14 @@
       "source_id": "beograd_petrovaradin_subotica",
       "direction_id": "beograd_subotica",
       "stops": [
+        {
+          "station_id": "beograd_centar",
+          "time": "19:55"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "20:03"
+        },
         {
           "station_id": "zemun",
           "time": "20:10"
@@ -5351,6 +5367,10 @@
           "time": "12:35"
         },
         {
+          "station_id": "tosin_bunar",
+          "time": "12:40"
+        },
+        {
           "station_id": "petrovaradin",
           "time": "13:09"
         },
@@ -5380,6 +5400,10 @@
         {
           "station_id": "beograd_centar",
           "time": "08:35"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "08:40"
         },
         {
           "station_id": "petrovaradin",
@@ -5413,6 +5437,10 @@
           "time": "14:35"
         },
         {
+          "station_id": "tosin_bunar",
+          "time": "14:40"
+        },
+        {
           "station_id": "petrovaradin",
           "time": "15:09"
         },
@@ -5441,7 +5469,11 @@
       "stops": [
         {
           "station_id": "beograd_centar",
-          "time": "10:34"
+          "time": "10:35"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "10:40"
         },
         {
           "station_id": "petrovaradin",
@@ -5473,6 +5505,10 @@
         {
           "station_id": "beograd_centar",
           "time": "16:35"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "16:40"
         },
         {
           "station_id": "petrovaradin",
@@ -6080,40 +6116,48 @@
       "direction_id": "beograd_subotica",
       "stops": [
         {
+          "station_id": "beograd_centar",
+          "time": "06:40"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "06:47"
+        },
+        {
           "station_id": "zemun",
-          "time": "06:30"
+          "time": "06:50"
         },
         {
           "station_id": "batajnica",
-          "time": "06:37"
+          "time": "06:57"
         },
         {
           "station_id": "nova_pazova",
-          "time": "06:43"
-        },
-        {
-          "station_id": "stara_pazova",
-          "time": "06:56"
-        },
-        {
-          "station_id": "indjija",
           "time": "07:03"
         },
         {
+          "station_id": "stara_pazova",
+          "time": "07:08"
+        },
+        {
+          "station_id": "indjija",
+          "time": "07:15"
+        },
+        {
           "station_id": "beska",
-          "time": "07:10"
-        },
-        {
-          "station_id": "sremski_karlovci",
-          "time": "07:17"
-        },
-        {
-          "station_id": "petrovaradin",
           "time": "07:22"
         },
         {
-          "station_id": "tps_novi_sad",
+          "station_id": "sremski_karlovci",
           "time": "07:29"
+        },
+        {
+          "station_id": "petrovaradin",
+          "time": "07:34"
+        },
+        {
+          "station_id": "tps_novi_sad",
+          "time": "07:40"
         }
       ]
     },
@@ -6623,7 +6667,15 @@
         },
         {
           "station_id": "zemun",
-          "time": "13:28"
+          "time": "13:33"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "13:37"
+        },
+        {
+          "station_id": "beograd_centar",
+          "time": "13:46"
         }
       ]
     },
@@ -6651,7 +6703,15 @@
         },
         {
           "station_id": "zemun",
-          "time": "18:52"
+          "time": "19:03"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "19:07"
+        },
+        {
+          "station_id": "beograd_centar",
+          "time": "19:16"
         }
       ]
     },
@@ -7618,6 +7678,10 @@
           "time": "17:50"
         },
         {
+          "station_id": "tosin_bunar",
+          "time": "18:16"
+        },
+        {
           "station_id": "beograd_centar",
           "time": "18:23"
         }
@@ -7654,6 +7718,10 @@
           "time": "10:48"
         },
         {
+          "station_id": "tosin_bunar",
+          "time": "11:16"
+        },
+        {
           "station_id": "beograd_centar",
           "time": "11:21"
         }
@@ -7683,6 +7751,10 @@
         {
           "station_id": "petrovaradin",
           "time": "16:48"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "17:16"
         },
         {
           "station_id": "beograd_centar",
@@ -7716,6 +7788,10 @@
           "time": "12:48"
         },
         {
+          "station_id": "tosin_bunar",
+          "time": "13:16"
+        },
+        {
           "station_id": "beograd_centar",
           "time": "13:21"
         }
@@ -7745,6 +7821,10 @@
         {
           "station_id": "petrovaradin",
           "time": "18:48"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "19:16"
         },
         {
           "station_id": "beograd_centar",
@@ -7778,6 +7858,10 @@
           "time": "14:48"
         },
         {
+          "station_id": "tosin_bunar",
+          "time": "15:16"
+        },
+        {
           "station_id": "beograd_centar",
           "time": "15:21"
         }
@@ -7807,6 +7891,10 @@
         {
           "station_id": "petrovaradin",
           "time": "20:48"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "21:16"
         },
         {
           "station_id": "beograd_centar",
@@ -8432,6 +8520,14 @@
         {
           "station_id": "zemun",
           "time": "06:05"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "06:08"
+        },
+        {
+          "station_id": "beograd_centar",
+          "time": "06:16"
         }
       ]
     },
@@ -8910,6 +9006,14 @@
       "direction_id": "beograd_sid",
       "stops": [
         {
+          "station_id": "beograd_centar",
+          "time": "13:55"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "14:03"
+        },
+        {
           "station_id": "zemun",
           "time": "14:16"
         },
@@ -8969,6 +9073,14 @@
       "source_id": "beograd_ruma_sremska_mitrovica_sid",
       "direction_id": "beograd_sid",
       "stops": [
+        {
+          "station_id": "beograd_centar",
+          "time": "19:55"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "20:03"
+        },
         {
           "station_id": "zemun",
           "time": "20:10"
@@ -9531,7 +9643,15 @@
         },
         {
           "station_id": "zemun",
-          "time": "13:28"
+          "time": "13:33"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "13:37"
+        },
+        {
+          "station_id": "beograd_centar",
+          "time": "13:46"
         }
       ]
     },
@@ -9591,7 +9711,15 @@
         },
         {
           "station_id": "zemun",
-          "time": "18:52"
+          "time": "19:03"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "19:07"
+        },
+        {
+          "station_id": "beograd_centar",
+          "time": "19:16"
         }
       ]
     },
@@ -15536,27 +15664,35 @@
       "stops": [
         {
           "station_id": "pancevo_vojlovica",
-          "time": "06:12"
+          "time": "06:35"
         },
         {
           "station_id": "pancevo_streliste",
-          "time": "06:14"
+          "time": "06:37"
         },
         {
           "station_id": "pancevo_varos",
-          "time": "06:17"
+          "time": "06:40"
         },
         {
           "station_id": "pancevo_gl_st",
-          "time": "06:22"
+          "time": "06:52"
         },
         {
           "station_id": "karadjordjev_park",
-          "time": "06:45"
+          "time": "07:16"
         },
         {
           "station_id": "beograd_centar_arr",
-          "time": "06:47"
+          "time": "07:25"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "07:33"
+        },
+        {
+          "station_id": "zemun",
+          "time": "07:36"
         }
       ],
       "rules": [
@@ -15593,7 +15729,15 @@
         },
         {
           "station_id": "beograd_centar_arr",
-          "time": "08:23"
+          "time": "08:25"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "08:33"
+        },
+        {
+          "station_id": "zemun",
+          "time": "08:36"
         }
       ],
       "rules": [
@@ -15630,7 +15774,15 @@
         },
         {
           "station_id": "beograd_centar_arr",
-          "time": "10:20"
+          "time": "10:25"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "10:33"
+        },
+        {
+          "station_id": "zemun",
+          "time": "10:36"
         }
       ],
       "rules": [
@@ -15720,6 +15872,18 @@
       "direction_id": "pancevo_vojlovica_zemun",
       "stops": [
         {
+          "station_id": "pancevo_vojlovica",
+          "time": "16:43"
+        },
+        {
+          "station_id": "pancevo_streliste",
+          "time": "16:45"
+        },
+        {
+          "station_id": "pancevo_varos",
+          "time": "16:47"
+        },
+        {
           "station_id": "pancevo_gl_st",
           "time": "16:56"
         },
@@ -15745,20 +15909,36 @@
       "direction_id": "pancevo_vojlovica_zemun",
       "stops": [
         {
+          "station_id": "pancevo_vojlovica",
+          "time": "17:35"
+        },
+        {
+          "station_id": "pancevo_streliste",
+          "time": "17:37"
+        },
+        {
           "station_id": "pancevo_varos",
-          "time": "17:30"
+          "time": "17:39"
         },
         {
           "station_id": "pancevo_gl_st",
-          "time": "17:34"
+          "time": "17:43"
         },
         {
           "station_id": "karadjordjev_park",
-          "time": "17:58"
+          "time": "18:07"
         },
         {
           "station_id": "beograd_centar_arr",
-          "time": "18:00"
+          "time": "18:10"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "18:18"
+        },
+        {
+          "station_id": "zemun",
+          "time": "18:21"
         }
       ],
       "rules": [
@@ -16076,8 +16256,8 @@
           "time": "04:15"
         },
         {
-          "station_id": "novi_beograd",
-          "time": "04:20"
+          "station_id": "tosin_bunar",
+          "time": "04:17"
         },
         {
           "station_id": "beograd_centar_arr",
@@ -16121,8 +16301,8 @@
           "time": "04:50"
         },
         {
-          "station_id": "novi_beograd",
-          "time": "04:55"
+          "station_id": "tosin_bunar",
+          "time": "04:52"
         },
         {
           "station_id": "beograd_centar_arr",
@@ -16199,6 +16379,14 @@
       "direction_id": "zemun_pancevo_vojlovica",
       "stops": [
         {
+          "station_id": "zemun",
+          "time": "07:48"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "07:52"
+        },
+        {
           "station_id": "beograd_centar_arr",
           "time": "08:05"
         },
@@ -16235,6 +16423,14 @@
       "source_id": "zemun_beograd_pancevo_vojlovica",
       "direction_id": "zemun_pancevo_vojlovica",
       "stops": [
+        {
+          "station_id": "zemun",
+          "time": "10:33"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "10:37"
+        },
         {
           "station_id": "beograd_centar_arr",
           "time": "10:55"
@@ -16319,7 +16515,19 @@
         },
         {
           "station_id": "pancevo_gl_st",
-          "time": "15:54"
+          "time": "15:55"
+        },
+        {
+          "station_id": "pancevo_varos",
+          "time": "16:00"
+        },
+        {
+          "station_id": "pancevo_streliste",
+          "time": "16:02"
+        },
+        {
+          "station_id": "pancevo_vojlovica",
+          "time": "16:05"
         }
       ],
       "rules": [
@@ -16335,20 +16543,36 @@
       "direction_id": "zemun_pancevo_vojlovica",
       "stops": [
         {
+          "station_id": "zemun",
+          "time": "16:33"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "16:37"
+        },
+        {
           "station_id": "beograd_centar_arr",
-          "time": "16:00"
+          "time": "16:52"
         },
         {
           "station_id": "karadjordjev_park",
-          "time": "16:02"
+          "time": "16:54"
         },
         {
           "station_id": "pancevo_gl_st",
-          "time": "16:21"
+          "time": "17:12"
         },
         {
           "station_id": "pancevo_varos",
-          "time": "16:26"
+          "time": "17:16"
+        },
+        {
+          "station_id": "pancevo_streliste",
+          "time": "17:18"
+        },
+        {
+          "station_id": "pancevo_vojlovica",
+          "time": "17:21"
         }
       ],
       "rules": [
@@ -16400,6 +16624,14 @@
       "source_id": "zemun_beograd_pancevo_vojlovica",
       "direction_id": "zemun_pancevo_vojlovica",
       "stops": [
+        {
+          "station_id": "zemun",
+          "time": "19:48"
+        },
+        {
+          "station_id": "tosin_bunar",
+          "time": "19:52"
+        },
         {
           "station_id": "beograd_centar_arr",
           "time": "20:05"
